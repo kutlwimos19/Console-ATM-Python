@@ -17,7 +17,7 @@ while Attempts > 0:
         break
     else:
         Attempts = Attempts - 1
-        print(f'Pin incorrect, you have {Attempts} left!')
+        print(f'Pin incorrect, you have {Attempts} attempt left!')
     
 if Attempts == 0:
     print('Too many incorrect attempts made, please contact your local bank.')
