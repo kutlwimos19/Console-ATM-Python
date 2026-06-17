@@ -5,8 +5,8 @@ A fully functional console-based ATM system written in Python, designed for lear
 ## Features
 
 - **PIN Verification**
-  - Secure access with a 4-digit PIN
-  - Maximum 3 attempts before the card is blocked
+  - Any 4-Digit number will suffice here.
+  - Maximum 3 attempts before the card is blocked.
 
 - **Deposit**
   - Deposit money with minimum and maximum limits
